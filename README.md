@@ -145,6 +145,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="73" alt="c logo"  /><img width="12" />
   
 ## 🏆 Contribution Snake
+<h2 align="center">🐍 GitHub Contribution Snake</h2>
 
 <p align="center">
   <picture>
@@ -157,12 +158,12 @@
       srcset="https://raw.githubusercontent.com/mohitsaini7005/mohitsaini7005/output/github-snake.svg"
     />
     <img
-      alt="GitHub Contribution Snake"
+      alt="GitHub Contribution Snake Animation"
       src="https://raw.githubusercontent.com/mohitsaini7005/mohitsaini7005/output/github-snake.svg"
+      width="100%"
     />
   </picture>
 </p>
- 
   ---
   ⭐ **If you like my work, consider giving a star to my repositories!** ⭐ <br>
   ✨ **Let's build something amazing together!** 🚀
