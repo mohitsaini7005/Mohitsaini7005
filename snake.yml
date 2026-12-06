@@ -16,20 +16,23 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
-      - name: Generate Snake Animation
+      - name: Generate contribution snake
         uses: Platane/snk@v3
         with:
           github_user_name: mohitsaini7005
+          github_token: ${{ secrets.GH_TOKEN || github.token }}
           outputs: |
-            dist/github-snake.svg
+            dist/github-snake.svg?palette=github-light
             dist/github-snake-dark.svg?palette=github-dark
 
-      - name: Deploy to Output Branch
+      - name: Publish generated files
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist
           publish_branch: output
           force_orphan: true
+          commit_message: "Update contribution snake"
